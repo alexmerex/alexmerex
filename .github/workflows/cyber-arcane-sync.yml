@@ -1,0 +1,62 @@
+name: Cyber-Arcane Hologram & 3D Telemetry Sync
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+  schedule:
+    - cron: "0 18 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  synthesize-holograms:
+    name: Render 3D Isometric Matrix, Cyber-Snake & Live Telemetry
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Sovereign Grimoire
+        uses: actions/checkout@v4
+
+      - name: Render 3D Isometric Cyber-Arcane Contribution City
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: config/cyber-arcane-3d.json
+
+      - name: Render Neon Cyber-Snake Contribution Eater
+        uses: Platane/snk/svg-only@v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/cyber-snake-dark.svg?palette=github-dark&color_snake=#ff007f&color_dots=#0d142c,#3a1c71,#7b2cbf,#c77dff,#00f0ff
+            dist/cyber-snake-light.svg?palette=github-light&color_snake=#7b2cbf&color_dots=#eef2ff,#c4b5fd,#9d4edd,#ff007f,#00bbf9
+
+      - name: Bundle 3D Isometric & Snake Artifacts
+        run: |
+          mkdir -p dist
+          cp -r profile-3d-contrib/*.svg dist/
+
+      - name: Deploy Live Visual Stream to Output Branch
+        uses: crazy-max/ghaction-github-pages@v5.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Refresh Self-Hosted Telemetry SVGs on Schedule
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 scripts/generate_profile_assets.py
+          if [[ -n "$(git status --porcelain assets/)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add assets/
+            git commit -m "chore(telemetry): auto-refresh cyber-arcane holographic HUD"
+            git push
+          fi

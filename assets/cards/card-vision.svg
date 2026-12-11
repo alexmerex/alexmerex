@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 232" width="100%" height="100%" role="img" aria-label="ObjectDetection Holographic Card">
+  <defs>
+    <linearGradient id="cbg-vision" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060919"/>
+      <stop offset="60%" stop-color="#0b1026"/>
+      <stop offset="100%" stop-color="#120824"/>
+    </linearGradient>
+    <linearGradient id="cbr-vision" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffd166" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#c77dff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ffd166" stop-opacity="0.85"/>
+    </linearGradient>
+    <radialGradient id="caura-vision" cx="88%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#ffd166" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#060919" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="cglow-vision" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', ui-monospace, monospace; }
+      .disp { font-family: 'Orbitron', 'Rajdhani', 'Bahnschrift', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+      .sans { font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Card Chassis -->
+  <rect x="2" y="2" width="576" height="228" rx="14" fill="url(#cbg-vision)" stroke="url(#cbr-vision)" stroke-width="1.5"/>
+  <rect x="2" y="2" width="576" height="228" rx="14" fill="url(#caura-vision)"/>
+
+  <!-- Corner HUD Accents -->
+  <path d="M 2 26 L 2 14 Q 2 2 14 2 L 32 2" fill="none" stroke="#ffd166" stroke-width="2.6" filter="url(#cglow-vision)"/>
+  <path d="M 578 206 L 578 218 Q 578 230 566 230 L 548 230" fill="none" stroke="#c77dff" stroke-width="2.6" filter="url(#cglow-vision)"/>
+
+  <!-- Top Codename & Tier Badge -->
+  <circle cx="32" cy="30" r="4" fill="#ffd166" filter="url(#cglow-vision)">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="44" y="34" fill="#ffd166" font-size="10.5" font-weight="700" class="mono" letter-spacing="1.8">SIGIL-04 // VISION AUDIT ENGINE</text>
+
+  <rect x="424" y="17" width="132" height="24" rx="12" fill="#0d1530" stroke="#c77dff" stroke-opacity="0.6" stroke-width="1"/>
+  <text x="490" y="33" text-anchor="middle" fill="#c77dff" font-size="9.5" font-weight="700" class="mono" letter-spacing="1.2">COMPUTER VISION</text>
+
+  <!-- Icon Sigil + Repo Title -->
+  <g transform="translate(26, 54)">
+    <rect x="0" y="0" width="44" height="44" rx="10" fill="#0d142e" stroke="#ffd166" stroke-opacity="0.65" stroke-width="1.2"/>
+    <path d="M 9 15 L 9 9 L 15 9 M 29 9 L 35 9 L 35 15 M 35 29 L 35 35 L 29 35 M 15 35 L 9 35 L 9 29" fill="none" stroke="#ffd166" stroke-width="2"/><circle cx="22" cy="22" r="5.5" fill="none" stroke="#c77dff" stroke-width="2"/>
+  </g>
+  <text x="84" y="76" fill="#ffffff" font-size="20" font-weight="800" class="disp" letter-spacing="0.8">ObjectDetection</text>
+  <text x="84" y="96" fill="#94a3b8" font-size="11" class="mono">github.com/alexmerex/ObjectDetection ↗</text>
+
+  <!-- Architecture Highlights -->
+  <text x="26" y="130" fill="#cbd5e1" font-size="12.5" class="sans">Reproducible, auditable 156-class YOLOv5s &amp; ONNX opset-17 Vietnamese food detector.</text>
+  <text x="26" y="152" fill="#cbd5e1" font-size="12.5" class="sans">SHA-256 checkpoint lock, allowlisted model loader, process isolation &amp; parity suite.</text>
+
+  <line x1="26" y1="168" x2="554" y2="168" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Tech Stack Pills -->
+  <g><rect x="26.0" y="182" width="71.8" height="24" rx="6" fill="#0c132b" stroke="#ffd166" stroke-opacity="0.55" stroke-width="1"/><text x="61.9" y="198" text-anchor="middle" fill="#ffd166" font-size="10.5" font-weight="600" class="mono">YOLOv5s</text><rect x="105.8" y="182" width="71.8" height="24" rx="6" fill="#0c132b" stroke="#ffd166" stroke-opacity="0.55" stroke-width="1"/><text x="141.7" y="198" text-anchor="middle" fill="#ffd166" font-size="10.5" font-weight="600" class="mono">ONNX 17</text><rect x="185.6" y="182" width="64.4" height="24" rx="6" fill="#0c132b" stroke="#ffd166" stroke-opacity="0.55" stroke-width="1"/><text x="217.8" y="198" text-anchor="middle" fill="#ffd166" font-size="10.5" font-weight="600" class="mono">Docker</text><rect x="258.0" y="182" width="108.8" height="24" rx="6" fill="#0c132b" stroke="#ffd166" stroke-opacity="0.55" stroke-width="1"/><text x="312.4" y="198" text-anchor="middle" fill="#ffd166" font-size="10.5" font-weight="600" class="mono">SHA-256 Lock</text><rect x="374.8" y="182" width="64.4" height="24" rx="6" fill="#0c132b" stroke="#ffd166" stroke-opacity="0.55" stroke-width="1"/><text x="407.0" y="198" text-anchor="middle" fill="#ffd166" font-size="10.5" font-weight="600" class="mono">Python</text></g>
+
+  <!-- Animated Energy Pulse on Bottom Rail -->
+  <rect x="30" y="228.5" width="90" height="2" rx="1" fill="#ffd166" filter="url(#cglow-vision)">
+    <animate attributeName="x" values="24;466;24" dur="5.5s" repeatCount="indefinite"/>
+  </rect>
+</svg>

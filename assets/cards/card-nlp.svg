@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 232" width="100%" height="100%" role="img" aria-label="TextExtraction Holographic Card">
+  <defs>
+    <linearGradient id="cbg-nlp" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060919"/>
+      <stop offset="60%" stop-color="#0b1026"/>
+      <stop offset="100%" stop-color="#120824"/>
+    </linearGradient>
+    <linearGradient id="cbr-nlp" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c77dff" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#00f0ff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#c77dff" stop-opacity="0.85"/>
+    </linearGradient>
+    <radialGradient id="caura-nlp" cx="88%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#c77dff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#060919" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="cglow-nlp" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', ui-monospace, monospace; }
+      .disp { font-family: 'Orbitron', 'Rajdhani', 'Bahnschrift', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+      .sans { font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Card Chassis -->
+  <rect x="2" y="2" width="576" height="228" rx="14" fill="url(#cbg-nlp)" stroke="url(#cbr-nlp)" stroke-width="1.5"/>
+  <rect x="2" y="2" width="576" height="228" rx="14" fill="url(#caura-nlp)"/>
+
+  <!-- Corner HUD Accents -->
+  <path d="M 2 26 L 2 14 Q 2 2 14 2 L 32 2" fill="none" stroke="#c77dff" stroke-width="2.6" filter="url(#cglow-nlp)"/>
+  <path d="M 578 206 L 578 218 Q 578 230 566 230 L 548 230" fill="none" stroke="#00f0ff" stroke-width="2.6" filter="url(#cglow-nlp)"/>
+
+  <!-- Top Codename & Tier Badge -->
+  <circle cx="32" cy="30" r="4" fill="#c77dff" filter="url(#cglow-nlp)">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="44" y="34" fill="#c77dff" font-size="10.5" font-weight="700" class="mono" letter-spacing="1.8">SIGIL-05 // KNOWLEDGE ALCHEMIST</text>
+
+  <rect x="424" y="17" width="132" height="24" rx="12" fill="#0d1530" stroke="#00f0ff" stroke-opacity="0.6" stroke-width="1"/>
+  <text x="490" y="33" text-anchor="middle" fill="#00f0ff" font-size="9.5" font-weight="700" class="mono" letter-spacing="1.2">NLP &amp; GRAPHS</text>
+
+  <!-- Icon Sigil + Repo Title -->
+  <g transform="translate(26, 54)">
+    <rect x="0" y="0" width="44" height="44" rx="10" fill="#0d142e" stroke="#c77dff" stroke-opacity="0.65" stroke-width="1.2"/>
+    <circle cx="13" cy="14" r="3.5" fill="#c77dff"/><circle cx="32" cy="14" r="3.5" fill="#00f0ff"/><circle cx="22" cy="31" r="3.5" fill="#c77dff"/><line x1="16" y1="15" x2="29" y2="15" stroke="#c77dff" stroke-width="1.6"/><line x1="14" y1="17" x2="20" y2="28" stroke="#c77dff" stroke-width="1.6"/><line x1="30" y1="17" x2="24" y2="28" stroke="#00f0ff" stroke-width="1.6"/>
+  </g>
+  <text x="84" y="76" fill="#ffffff" font-size="20" font-weight="800" class="disp" letter-spacing="0.8">TextExtraction</text>
+  <text x="84" y="96" fill="#94a3b8" font-size="11" class="mono">github.com/alexmerex/TextExtraction ↗</text>
+
+  <!-- Architecture Highlights -->
+  <text x="26" y="130" fill="#cbd5e1" font-size="12.5" class="sans">Hybrid Java + Python NLP pipeline for bilingual EN/VI coreference resolution.</text>
+  <text x="26" y="152" fill="#cbd5e1" font-size="12.5" class="sans">Extracts structured relational triples &amp; knowledge graphs via Stanford CoreNLP &amp; MinIE.</text>
+
+  <line x1="26" y1="168" x2="554" y2="168" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Tech Stack Pills -->
+  <g><rect x="26.0" y="182" width="64.4" height="24" rx="6" fill="#0c132b" stroke="#c77dff" stroke-opacity="0.55" stroke-width="1"/><text x="58.2" y="198" text-anchor="middle" fill="#c77dff" font-size="10.5" font-weight="600" class="mono">Python</text><rect x="98.4" y="182" width="49.6" height="24" rx="6" fill="#0c132b" stroke="#c77dff" stroke-opacity="0.55" stroke-width="1"/><text x="123.2" y="198" text-anchor="middle" fill="#c77dff" font-size="10.5" font-weight="600" class="mono">Java</text><rect x="156.0" y="182" width="71.8" height="24" rx="6" fill="#0c132b" stroke="#c77dff" stroke-opacity="0.55" stroke-width="1"/><text x="191.9" y="198" text-anchor="middle" fill="#c77dff" font-size="10.5" font-weight="600" class="mono">CoreNLP</text><rect x="235.8" y="182" width="57.0" height="24" rx="6" fill="#0c132b" stroke="#c77dff" stroke-opacity="0.55" stroke-width="1"/><text x="264.3" y="198" text-anchor="middle" fill="#c77dff" font-size="10.5" font-weight="600" class="mono">MinIE</text><rect x="300.8" y="182" width="131.0" height="24" rx="6" fill="#0c132b" stroke="#c77dff" stroke-opacity="0.55" stroke-width="1"/><text x="366.3" y="198" text-anchor="middle" fill="#c77dff" font-size="10.5" font-weight="600" class="mono">Knowledge Graph</text></g>
+
+  <!-- Animated Energy Pulse on Bottom Rail -->
+  <rect x="30" y="228.5" width="90" height="2" rx="1" fill="#c77dff" filter="url(#cglow-nlp)">
+    <animate attributeName="x" values="24;466;24" dur="5.5s" repeatCount="indefinite"/>
+  </rect>
+</svg>

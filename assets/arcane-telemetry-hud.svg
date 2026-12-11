@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" width="100%" height="100%" role="img" aria-label="ALEXMEREX Live Cyber-Arcane Telemetry Console">
+  <defs>
+    <linearGradient id="hudBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050713"/>
+      <stop offset="50%" stop-color="#0a0e24"/>
+      <stop offset="100%" stop-color="#0e0620"/>
+    </linearGradient>
+    <linearGradient id="panelStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#7b2cbf" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#ff007f" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="radarFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#ff007f" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="lgBar0" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#00f0ff"/><stop offset="100%" stop-color="#0088ff"/></linearGradient><linearGradient id="lgBar1" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#ffd166"/><stop offset="100%" stop-color="#ff9f1c"/></linearGradient><linearGradient id="lgBar2" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#c77dff"/><stop offset="100%" stop-color="#7b2cbf"/></linearGradient><linearGradient id="lgBar3" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#ff007f"/><stop offset="100%" stop-color="#9d4edd"/></linearGradient><linearGradient id="lgBar4" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#00f5d4"/><stop offset="100%" stop-color="#00bbf9"/></linearGradient><linearGradient id="lgBar5" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#6366f1"/></linearGradient>
+    <filter id="barGlow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="2.8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', ui-monospace, monospace; }
+      .disp { font-family: 'Orbitron', 'Rajdhani', 'Bahnschrift', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Outer Console Chassis -->
+  <rect x="2" y="2" width="1196" height="366" rx="16" fill="url(#hudBg)" stroke="url(#panelStroke)" stroke-width="1.5"/>
+
+  <!-- Top Telemetry Title Bar -->
+  <rect x="22" y="16" width="1156" height="30" rx="6" fill="#090f26" stroke="#1e293b" stroke-width="1"/>
+  <text x="38" y="35" fill="#00f0ff" font-size="11.5" font-weight="700" class="mono" letter-spacing="2">◈ AETHER-TELEMETRY // LIVE SYSTEM DIAGNOSTICS &amp; ELEMENTAL MATRIX</text>
+  <text x="1162" y="35" text-anchor="end" fill="#ffd166" font-size="11" class="mono" letter-spacing="1.5">SYNC: GITHUB-API // AUTO-REFRESH</text>
+
+  <!-- ================= PANEL 1: CHRONO-CORE & VETERAN RANK ================= -->
+  <rect x="22" y="58" width="372" height="292" rx="12" fill="#070b1c" fill-opacity="0.88" stroke="#00f0ff" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="42" y="83" fill="#00f0ff" font-size="12" font-weight="700" class="mono" letter-spacing="1.6">01 // CHRONO-IDENTITY</text>
+  <line x1="42" y1="93" x2="374" y2="93" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Circular Veteran Reactor Gauge -->
+  <g transform="translate(110, 166)">
+    <circle cx="0" cy="0" r="52" fill="none" stroke="#16203d" stroke-width="6"/>
+    <circle cx="0" cy="0" r="52" fill="none" stroke="#00f0ff" stroke-width="5" stroke-dasharray="275 60" stroke-linecap="round" filter="url(#barGlow)">
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="16s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="40" fill="none" stroke="#c77dff" stroke-width="1.5" stroke-dasharray="8 6">
+      <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="11s" repeatCount="indefinite"/>
+    </circle>
+    <text x="0" y="-2" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="900" class="disp">11+</text>
+    <text x="0" y="15" text-anchor="middle" fill="#00f0ff" font-size="9" font-weight="700" class="mono" letter-spacing="1.2">YRS MATRIX</text>
+  </g>
+
+  <!-- Right of Gauge Metadata -->
+  <text x="182" y="132" fill="#94a3b8" font-size="10" class="mono" letter-spacing="1">CLASSIFICATION</text>
+  <text x="182" y="150" fill="#ffd166" font-size="14" font-weight="800" class="disp" letter-spacing="1">ELDER ARCHITECT</text>
+  <text x="182" y="176" fill="#94a3b8" font-size="10" class="mono" letter-spacing="1">GENESIS EPOCH</text>
+  <text x="182" y="194" fill="#e2e8f0" font-size="13.5" font-weight="700" class="mono">2015.06.26 → PRESENT</text>
+
+  <!-- 4 Tactical Stat Tiles -->
+  <g transform="translate(40, 234)">
+    <rect x="0" y="0" width="160" height="46" rx="7" fill="#0c132b" stroke="#1e293b"/>
+    <text x="12" y="18" fill="#64748b" font-size="9.5" class="mono">PUBLIC GRIMOIRES</text>
+    <text x="12" y="36" fill="#00f5d4" font-size="15" font-weight="800" class="mono">9 SYSTEMS</text>
+
+    <rect x="174" y="0" width="160" height="46" rx="7" fill="#0c132b" stroke="#1e293b"/>
+    <text x="186" y="18" fill="#64748b" font-size="9.5" class="mono">TECH RUNTIMES</text>
+    <text x="186" y="36" fill="#c77dff" font-size="15" font-weight="800" class="mono">8 LANGUAGES</text>
+
+    <rect x="0" y="56" width="160" height="46" rx="7" fill="#0c132b" stroke="#1e293b"/>
+    <text x="12" y="74" fill="#64748b" font-size="9.5" class="mono">SECURITY POSTURE</text>
+    <text x="12" y="92" fill="#00f0ff" font-size="13.5" font-weight="800" class="mono">ZERO-TRUST</text>
+
+    <rect x="174" y="56" width="160" height="46" rx="7" fill="#0c132b" stroke="#1e293b"/>
+    <text x="186" y="74" fill="#64748b" font-size="9.5" class="mono">HOME CITADEL</text>
+    <text x="186" y="92" fill="#ffd166" font-size="13.5" font-weight="800" class="mono">SAIGON, VN</text>
+  </g>
+
+  <!-- ================= PANEL 2: ELEMENTAL CODE SPECTRUM ================= -->
+  <rect x="410" y="58" width="380" height="292" rx="12" fill="#070b1c" fill-opacity="0.88" stroke="#c77dff" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="432" y="83" fill="#c77dff" font-size="12" font-weight="700" class="mono" letter-spacing="1.6">02 // ELEMENTAL CODE SPECTRUM</text>
+  <line x1="432" y1="93" x2="768" y2="93" stroke="#1e293b" stroke-width="1"/>
+  <g transform="translate(0, 8)">
+    <g><text x="432" y="104" fill="#e2e8f0" font-size="11.5" font-weight="600" class="mono">Python • Systems &amp; AI</text><text x="768" y="104" text-anchor="end" fill="#00f0ff" font-size="11.5" font-weight="700" class="mono">51.2%</text><rect x="432" y="111" width="336" height="8" rx="4" fill="#111832" stroke="#1e293b" stroke-width="0.8"/><rect x="432" y="111" width="264.7" height="8" rx="4" fill="url(#lgBar0)" filter="url(#barGlow)"><animate attributeName="opacity" values="0.78;1;0.78" dur="2.80s" repeatCount="indefinite"/></rect></g><g><text x="432" y="144" fill="#e2e8f0" font-size="11.5" font-weight="600" class="mono">JavaScript • Web &amp; API</text><text x="768" y="144" text-anchor="end" fill="#ffd166" font-size="11.5" font-weight="700" class="mono">18.5%</text><rect x="432" y="151" width="336" height="8" rx="4" fill="#111832" stroke="#1e293b" stroke-width="0.8"/><rect x="432" y="151" width="95.6" height="8" rx="4" fill="url(#lgBar1)" filter="url(#barGlow)"><animate attributeName="opacity" values="0.78;1;0.78" dur="3.15s" repeatCount="indefinite"/></rect></g><g><text x="432" y="184" fill="#e2e8f0" font-size="11.5" font-weight="600" class="mono">TypeScript • Mobile/Expo</text><text x="768" y="184" text-anchor="end" fill="#c77dff" font-size="11.5" font-weight="700" class="mono">15.9%</text><rect x="432" y="191" width="336" height="8" rx="4" fill="#111832" stroke="#1e293b" stroke-width="0.8"/><rect x="432" y="191" width="82.2" height="8" rx="4" fill="url(#lgBar2)" filter="url(#barGlow)"><animate attributeName="opacity" values="0.78;1;0.78" dur="3.50s" repeatCount="indefinite"/></rect></g><g><text x="432" y="224" fill="#e2e8f0" font-size="11.5" font-weight="600" class="mono">PyTorch / Jupyter • Quant</text><text x="768" y="224" text-anchor="end" fill="#ff007f" font-size="11.5" font-weight="700" class="mono">7.4%</text><rect x="432" y="231" width="336" height="8" rx="4" fill="#111832" stroke="#1e293b" stroke-width="0.8"/><rect x="432" y="231" width="38.3" height="8" rx="4" fill="url(#lgBar3)" filter="url(#barGlow)"><animate attributeName="opacity" values="0.78;1;0.78" dur="3.85s" repeatCount="indefinite"/></rect></g><g><text x="432" y="264" fill="#e2e8f0" font-size="11.5" font-weight="600" class="mono">C# / .NET 8 • Enterprise</text><text x="768" y="264" text-anchor="end" fill="#00f5d4" font-size="11.5" font-weight="700" class="mono">4.6%</text><rect x="432" y="271" width="336" height="8" rx="4" fill="#111832" stroke="#1e293b" stroke-width="0.8"/><rect x="432" y="271" width="23.8" height="8" rx="4" fill="url(#lgBar4)" filter="url(#barGlow)"><animate attributeName="opacity" values="0.78;1;0.78" dur="4.20s" repeatCount="indefinite"/></rect></g><g><text x="432" y="304" fill="#e2e8f0" font-size="11.5" font-weight="600" class="mono">HTML/CSS • UI Styling</text><text x="768" y="304" text-anchor="end" fill="#38bdf8" font-size="11.5" font-weight="700" class="mono">2.5%</text><rect x="432" y="311" width="336" height="8" rx="4" fill="#111832" stroke="#1e293b" stroke-width="0.8"/><rect x="432" y="311" width="18.0" height="8" rx="4" fill="url(#lgBar5)" filter="url(#barGlow)"><animate attributeName="opacity" values="0.78;1;0.78" dur="4.55s" repeatCount="indefinite"/></rect></g>
+  </g>
+
+  <!-- ================= PANEL 3: HEX-DOMAIN RESONANCE RADAR ================= -->
+  <rect x="806" y="58" width="372" height="292" rx="12" fill="#070b1c" fill-opacity="0.88" stroke="#ff007f" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="826" y="83" fill="#ff007f" font-size="12" font-weight="700" class="mono" letter-spacing="1.6">03 // TRI-REALM RESONANCE</text>
+  <line x1="826" y1="93" x2="1158" y2="93" stroke="#1e293b" stroke-width="1"/>
+
+  <g>
+    <polygon points="992.00,177.94 1015.43,191.47 1015.43,218.53 992.00,232.06 968.57,218.53 968.57,191.47" fill="none" stroke="#283558" stroke-width="1" stroke-dasharray="3 3"/><polygon points="992.00,150.88 1038.87,177.94 1038.87,232.06 992.00,259.12 945.13,232.06 945.13,177.94" fill="none" stroke="#283558" stroke-width="1" stroke-dasharray="3 3"/><polygon points="992.00,123.00 1063.01,164.00 1063.01,246.00 992.00,287.00 920.99,246.00 920.99,164.00" fill="none" stroke="#283558" stroke-width="1" stroke-dasharray="none"/>
+    <line x1="992.0" y1="205.0" x2="992.00" y2="123.00" stroke="#233052" stroke-width="1"/><line x1="992.0" y1="205.0" x2="1063.01" y2="164.00" stroke="#233052" stroke-width="1"/><line x1="992.0" y1="205.0" x2="1063.01" y2="246.00" stroke="#233052" stroke-width="1"/><line x1="992.0" y1="205.0" x2="992.00" y2="287.00" stroke="#233052" stroke-width="1"/><line x1="992.0" y1="205.0" x2="920.99" y2="246.00" stroke="#233052" stroke-width="1"/><line x1="992.0" y1="205.0" x2="920.99" y2="164.00" stroke="#233052" stroke-width="1"/>
+    <polygon points="992.00,126.28 1057.33,167.28 1055.91,241.90 992.00,277.16 928.09,241.90 925.96,166.87" fill="url(#radarFill)" stroke="#00f0ff" stroke-width="2" filter="url(#barGlow)">
+      <animate attributeName="stroke-opacity" values="0.65;1;0.65" dur="3s" repeatCount="indefinite"/>
+    </polygon>
+    <circle cx="992.00" cy="126.28" r="4" fill="#00f0ff" filter="url(#barGlow)"><animate attributeName="r" values="3.2;5.2;3.2" dur="2.20s" repeatCount="indefinite"/></circle><circle cx="1057.33" cy="167.28" r="4" fill="#ff007f" filter="url(#barGlow)"><animate attributeName="r" values="3.2;5.2;3.2" dur="2.45s" repeatCount="indefinite"/></circle><circle cx="1055.91" cy="241.90" r="4" fill="#c77dff" filter="url(#barGlow)"><animate attributeName="r" values="3.2;5.2;3.2" dur="2.70s" repeatCount="indefinite"/></circle><circle cx="992.00" cy="277.16" r="4" fill="#ffd166" filter="url(#barGlow)"><animate attributeName="r" values="3.2;5.2;3.2" dur="2.95s" repeatCount="indefinite"/></circle><circle cx="928.09" cy="241.90" r="4" fill="#00f5d4" filter="url(#barGlow)"><animate attributeName="r" values="3.2;5.2;3.2" dur="3.20s" repeatCount="indefinite"/></circle><circle cx="925.96" cy="166.87" r="4" fill="#38bdf8" filter="url(#barGlow)"><animate attributeName="r" values="3.2;5.2;3.2" dur="3.45s" repeatCount="indefinite"/></circle>
+    <text x="992.00" y="108.00" text-anchor="middle" fill="#00f0ff" font-size="9.5" font-weight="700" class="mono">NET STEALTH</text><text x="1083.80" y="158.50" text-anchor="start" fill="#ff007f" font-size="9.5" font-weight="700" class="mono">QUANT / ML</text><text x="1083.80" y="259.50" text-anchor="start" fill="#c77dff" font-size="9.5" font-weight="700" class="mono">NLP &amp; KG</text><text x="992.00" y="310.00" text-anchor="middle" fill="#ffd166" font-size="9.5" font-weight="700" class="mono">CV / ONNX</text><text x="900.20" y="259.50" text-anchor="end" fill="#00f5d4" font-size="9.5" font-weight="700" class="mono">.NET / API</text><text x="900.20" y="158.50" text-anchor="end" fill="#38bdf8" font-size="9.5" font-weight="700" class="mono">MOBILE / TS</text>
+  </g>
+  <text x="992" y="336" text-anchor="middle" fill="#64748b" font-size="10" class="mono" letter-spacing="1.4">MULTI-DOMAIN SYNERGY INDEX: 98.4%</text>
+</svg>
