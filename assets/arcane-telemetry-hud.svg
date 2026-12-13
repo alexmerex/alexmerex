@@ -61,7 +61,7 @@
   <g transform="translate(40, 234)">
     <rect x="0" y="0" width="160" height="46" rx="7" fill="#0c132b" stroke="#1e293b"/>
     <text x="12" y="18" fill="#64748b" font-size="9.5" class="mono">PUBLIC GRIMOIRES</text>
-    <text x="12" y="36" fill="#00f5d4" font-size="15" font-weight="800" class="mono">9 SYSTEMS</text>
+    <text x="12" y="36" fill="#00f5d4" font-size="15" font-weight="800" class="mono">10 SYSTEMS</text>
 
     <rect x="174" y="0" width="160" height="46" rx="7" fill="#0c132b" stroke="#1e293b"/>
     <text x="186" y="18" fill="#64748b" font-size="9.5" class="mono">TECH RUNTIMES</text>
