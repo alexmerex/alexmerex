@@ -47,7 +47,7 @@
     <circle cx="0" cy="0" r="40" fill="none" stroke="#c77dff" stroke-width="1.5" stroke-dasharray="8 6">
       <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="11s" repeatCount="indefinite"/>
     </circle>
-    <text x="0" y="-2" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="900" class="disp">11+</text>
+    <text x="0" y="-2" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="900" class="disp">12+</text>
     <text x="0" y="15" text-anchor="middle" fill="#00f0ff" font-size="9" font-weight="700" class="mono" letter-spacing="1.2">YRS MATRIX</text>
   </g>
 
